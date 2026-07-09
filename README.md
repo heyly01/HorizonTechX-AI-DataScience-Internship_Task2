@@ -2,20 +2,20 @@
 
 ## 📌 Project Overview
 
-This project was developed as part of the **Horizon TechX AI & Data Science Internship**.
+This project was developed as part of the Horizon TechX AI & Data Science Internship.
 
-Smart FAQ Assistant is an AI-powered question-answering application built using Python and Natural Language Processing (NLP). It helps users get relevant answers by comparing their questions with existing FAQ data.
+Smart FAQ Assistant is an AI-based Natural Language Processing (NLP) application designed to automatically answer user questions by finding the most relevant response from a FAQ dataset.
 
-The system uses text similarity techniques to understand user queries and return the most suitable response automatically.
+The system processes user queries, analyzes text similarity, and provides accurate answers using machine learning-based text matching techniques.
 
 ## 🚀 Features
 
-- Interactive FAQ assistant
-- User question processing
-- Automatic answer generation
-- Custom FAQ dataset support
+- Interactive question-answer system
+- Automatic FAQ response generation
 - Text similarity-based matching
-- Simple and responsive web interface
+- Custom FAQ dataset support
+- Real-time query processing
+- Simple and user-friendly interface
 
 ## 🛠️ Technologies Used
 
@@ -29,11 +29,13 @@ The system uses text similarity techniques to understand user queries and return
 
 ## 📂 Project Structure
 
-Task2_FAQ_Assistant/
+Task2_Smart_FAQ_Assistant/
 
-├── app1.py
-├── faq_data.csv
-├── requirements.txt
+├── app.py  
+├── faq_data.csv  
+├── requirements.txt  
+├── README.md  
+└── screenshots/
 
 
 ## ⚙️ Installation & Setup
@@ -42,66 +44,66 @@ Clone the repository:
 
 git clone <repository-link>
 
+
 Install required dependencies:
 
 pip install -r requirements.txt
+
 
 Run the application:
 
 streamlit run app.py
 
 
-## 📊 Working Process
+## 📊 Workflow
 
 User Question
 
-↓  
+↓
 
-Text Processing  
+Text Processing
 
-↓  
+↓
 
-TF-IDF Vectorization  
+TF-IDF Vectorization
 
-↓  
+↓
 
-Cosine Similarity Matching  
+Similarity Calculation
 
-↓  
+↓
 
-Best Matching Answer
+Relevant Answer Generation
 
 
 ## 🧠 NLP Approach
 
-**TF-IDF Vectorization**
+Natural Language Processing techniques are used to process and understand user questions.
 
-Converts text data into numerical form so the machine learning model can understand and compare sentences.
+TF-IDF Vectorization converts text into numerical features that can be analyzed by the system.
 
-**Cosine Similarity**
-
-Calculates similarity between the user's question and available FAQ questions to find the closest match.
+Cosine Similarity measures the similarity between the user's query and existing FAQ questions to identify the closest matching response.
 
 
 ## 🎯 Learning Outcomes
 
-Through this project, I learned:
+Through this project, I gained experience in:
 
-- Implementation of NLP concepts
-- Text processing techniques
-- Working with TF-IDF features
-- Similarity-based search logic
-- Building interactive AI applications
-- Deploying machine learning solutions with Streamlit
+- Understanding NLP-based search systems
+- Working with text preprocessing techniques
+- Implementing TF-IDF feature extraction
+- Applying similarity-based matching algorithms
+- Building AI-powered applications
+- Creating interactive applications using Streamlit
 
 
 ## 👩‍💻 Developed By
 
-**Helly Jain**  
+Helly Jain  
 MSc IT Student  
 AI & Data Science Intern - Horizon TechX
 
 
 ## 🔖 Skills
 
-Python | NLP | Machine Learning | Streamlit | Data Science | AI
+Python | NLP | Machine Learning | Streamlit | Scikit-learn | Artificial Intelligence | Data Science
